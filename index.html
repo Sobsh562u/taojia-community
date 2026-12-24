@@ -2,23 +2,57 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
-<title>逃家游戏 · 正在前往 taojia.icu</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="canonical" href="https://taojia.icu/">
-<meta http-equiv="refresh" content="0; url=https://taojia.icu/">
-<script>location.replace('https://taojia.icu' + location.pathname + location.search + location.hash);</script>
+<title>陶家 · 分站 | 逃家游戏入口</title>
+<meta name="description" content="陶家分站：逃家游戏（屋檐之外）的另一个入口。主站在 www.taojia.icu，这里放直达链接和公告。">
+<link rel="canonical" href="https://www.taojia.icu/">
 <style>
-  html,body{margin:0;height:100%;background:#0f1115;color:#e8e8ea;
-    font-family:system-ui,-apple-system,"Microsoft YaHei",sans-serif;
-    display:flex;align-items:center;justify-content:center;text-align:center}
-  a{color:#7cc4ff}
-  p{line-height:1.8;font-size:15px}
+  :root{--bg:#0b0d12;--card:#151922;--line:#242a36;--tx:#e7ecf5;--dim:#8d97a8;--acc:#5ac8fa;--warm:#ffb454}
+  *{box-sizing:border-box}
+  body{margin:0;background:radial-gradient(120% 80% at 50% 0%,#141a26 0%,var(--bg) 60%);color:var(--tx);
+       font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+       min-height:100vh;display:flex;align-items:center;justify-content:center;padding:28px 18px}
+  .wrap{width:100%;max-width:760px}
+  .kicker{color:var(--warm);letter-spacing:.18em;font-size:12px;text-transform:uppercase;margin-bottom:10px}
+  h1{margin:0 0 6px;font-size:28px;letter-spacing:.02em}
+  h1 small{display:block;font-size:13px;color:var(--dim);font-weight:400;letter-spacing:.06em;margin-top:8px}
+  .lead{color:#b9c3d3;margin:18px 0 22px;font-size:15px}
+  .go{display:inline-flex;align-items:center;gap:10px;background:linear-gradient(180deg,#2a6f97,#1f5878);
+      color:#fff;text-decoration:none;padding:13px 22px;border-radius:12px;font-weight:600;
+      border:1px solid #3d87b3;box-shadow:0 8px 24px rgba(42,111,151,.28)}
+  .go:hover{filter:brightness(1.12)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin:26px 0 6px}
+  .grid a{display:block;background:var(--card);border:1px solid var(--line);border-radius:11px;
+      padding:13px 15px;color:var(--tx);text-decoration:none;font-size:14px;transition:.15s}
+  .grid a span{display:block;color:var(--dim);font-size:12px;margin-top:3px}
+  .grid a:hover{border-color:var(--acc);transform:translateY(-1px)}
+  .note{margin-top:26px;padding-top:18px;border-top:1px solid var(--line);color:var(--dim);font-size:13px}
+  .note b{color:#c6cfdd;font-weight:600}
+  code{background:#1b2029;padding:1px 6px;border-radius:5px;color:#9fd3ee;font-size:13px}
 </style>
 </head>
 <body>
-<div>
-  <p>正在跳转到 <a href="https://taojia.icu/">taojia.icu</a> …</p>
-  <p>如果没有自动跳转，请点击上面的链接。</p>
+<div class="wrap">
+  <div class="kicker">taojia.icu / 分站</div>
+  <h1>陶家 · 分站<small>逃家游戏 · 屋檐之外</small></h1>
+
+  <p class="lead">你要找的游戏在<b>主站</b>。这个页面是另一个入口，用来当书签、当公告板，顺便证明裸域也是活的。</p>
+
+  <a class="go" href="https://www.taojia.icu/">进入主站 →</a>
+
+  <div class="grid">
+    <a href="https://www.taojia.icu/新手入门.html">新手入门<span>第一次玩看这页</span></a>
+    <a href="https://www.taojia.icu/玩法与难度.html">玩法与难度<span>20 个难度怎么开</span></a>
+    <a href="https://www.taojia.icu/结局图鉴.html">结局图鉴<span>53 条结局</span></a>
+    <a href="https://www.taojia.icu/更新记录.html">更新记录<span>每次改了什么</span></a>
+    <a href="https://www.taojia.icu/存档与账号.html">存档与账号<span>导出、云存档</span></a>
+    <a href="https://www.taojia.icu/常见问题.html">常见问题<span>卡住了先看这里</span></a>
+  </div>
+
+  <p class="note">
+    <b>两个域名的分工：</b>主站 <code>www.taojia.icu</code> 放全部内容；这个分站 <code>taojia.icu</code> 只是入口页，点上面的按钮就会进主站。<br>
+    有 20 个难度、53 条结局，新加的「核弹爆炸版」会把本地存档炸掉——记得先导出备份。
+  </p>
 </div>
 </body>
 </html>
